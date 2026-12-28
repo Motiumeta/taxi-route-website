@@ -1,0 +1,8 @@
+{
+  "latestVersionCode": 2,
+  "latestVersionName": "0.3.0",
+  "minVersionCode": 1,
+  "apkUrl": "https://taxi-route-website.vercel.app/Download/taxi-route.apk",
+  "notes": "New: several trip options, bus/taxi/private rides, update checker.",
+  "announcement": null
+}
